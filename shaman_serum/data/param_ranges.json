@@ -1,0 +1,1333 @@
+{
+ "numeric": {
+  "Arp.kParamActiveClipID": [
+   11.0,
+   11.0
+  ],
+  "Arp.kParamEnabled": [
+   1.0,
+   1.0
+  ],
+  "ArpClip.kParamDotted": [
+   1.0,
+   1.0
+  ],
+  "ArpClip.kParamGate": [
+   48.55400323867798,
+   83.8596522808075
+  ],
+  "ArpClip.kParamRate": [
+   0.23076923191547394,
+   0.4615384638309479
+  ],
+  "ArpClip.kParamTransposeRange": [
+   1.0,
+   2.0
+  ],
+  "ArpClip.kParamTransposeShift": [
+   12.0,
+   24.0
+  ],
+  "ClipPlayer.kParamEnabled": [
+   1.0,
+   1.0
+  ],
+  "ClipPlayer.kParamSpanKeyboardClip": [
+   0.0,
+   0.0
+  ],
+  "Env.kParamAttack": [
+   0.0,
+   5.99072450617313
+  ],
+  "Env.kParamCurve1": [
+   1.999955756559757e-10,
+   73.82352948188782
+  ],
+  "Env.kParamCurve2": [
+   1.999955756559757e-10,
+   83.75686407089233
+  ],
+  "Env.kParamCurve3": [
+   34.5098078250885,
+   66.60000085830688
+  ],
+  "Env.kParamDecay": [
+   0.0014869126228749957,
+   4.860260877893011
+  ],
+  "Env.kParamHold": [
+   6.563451744061836e-08,
+   2.48831925842294
+  ],
+  "Env.kParamRelease": [
+   2.4159733027696013e-07,
+   3.2526526979643267
+  ],
+  "Env.kParamSustain": [
+   0.0,
+   0.9769737124443054
+  ],
+  "Env.kParamVoiceStealRestart": [
+   0.0,
+   0.0
+  ],
+  "FXBode.kParamBeatSync": [
+   1.0,
+   1.0
+  ],
+  "FXBode.kParamBlur": [
+   39.47368562221527,
+   96.71835899353027
+  ],
+  "FXBode.kParamDelayTime": [
+   0.032839403173070186,
+   0.032839403173070186
+  ],
+  "FXBode.kParamEnable": [
+   0.0,
+   0.0
+  ],
+  "FXBode.kParamFeedback": [
+   100.0,
+   100.0
+  ],
+  "FXBode.kParamMonoInput": [
+   1.0,
+   1.0
+  ],
+  "FXBode.kParamOutputMix": [
+   -100.0,
+   -0.350874662399292
+  ],
+  "FXBode.kParamOutputWidth": [
+   0.0,
+   76.95826292037964
+  ],
+  "FXBode.kParamRange": [
+   1.0542479248563161,
+   1570.7168460159858
+  ],
+  "FXBode.kParamShift": [
+   -42.80701279640198,
+   74.87566471099854
+  ],
+  "FXBode.kParamWet": [
+   0.0,
+   32.832080125808716
+  ],
+  "FXChorus.kParamDelay": [
+   0.0,
+   14.182825696105112
+  ],
+  "FXChorus.kParamDelay2": [
+   4.161280727856127,
+   10.858725484388358
+  ],
+  "FXChorus.kParamDepth": [
+   3.042935869535265,
+   11.40401018625338
+  ],
+  "FXChorus.kParamFeedback": [
+   0.0,
+   95.0
+  ],
+  "FXChorus.kParamFilt": [
+   50.0,
+   20000.0
+  ],
+  "FXChorus.kParamFiltMode": [
+   1.0,
+   1.0
+  ],
+  "FXChorus.kParamLevelOut": [
+   0.707602322101593,
+   0.707602322101593
+  ],
+  "FXChorus.kParamRate": [
+   0.013870669288203661,
+   0.13211251037858224
+  ],
+  "FXChorus.kParamWet": [
+   0.0,
+   75.43859481811523
+  ],
+  "FXComp.kParamAttack": [
+   0.10000000149011612,
+   221.96840684525654
+  ],
+  "FXComp.kParamCompensatedWetDry": [
+   0.0,
+   0.0
+  ],
+  "FXComp.kParamEnable": [
+   0.0,
+   0.0
+  ],
+  "FXComp.kParamGain0": [
+   2.4999990463256836,
+   12.499998092651367
+  ],
+  "FXComp.kParamGain1": [
+   1.125,
+   8.000000953674316
+  ],
+  "FXComp.kParamGain2": [
+   -9.0,
+   4.600000000000001
+  ],
+  "FXComp.kParamLevelOut": [
+   0.3976608216762543,
+   1.0
+  ],
+  "FXComp.kParamMakeup": [
+   1.0207756235782788,
+   17.159074663797917
+  ],
+  "FXComp.kParamMultiband": [
+   1.0,
+   1.0
+  ],
+  "FXComp.kParamRatio": [
+   1.44303731685438,
+   1000000.0
+  ],
+  "FXComp.kParamRatio0": [
+   0.5454545021057129,
+   0.9939393997192383
+  ],
+  "FXComp.kParamRatioBelow": [
+   0.75,
+   0.75
+  ],
+  "FXComp.kParamRatioBelow0": [
+   0.0,
+   0.6290909051895142
+  ],
+  "FXComp.kParamRatioBelow1": [
+   0.807272732257843,
+   0.8981817960739136
+  ],
+  "FXComp.kParamRatioBelow2": [
+   0.3030303120613098,
+   0.8489701747894287
+  ],
+  "FXComp.kParamRelease": [
+   0.10852214815656001,
+   998.200691526893
+  ],
+  "FXComp.kParamThresh": [
+   0.06499218940734863,
+   0.7613247036933899
+  ],
+  "FXComp.kParamThreshUD0": [
+   39.68253433704376,
+   162.4338150024414
+  ],
+  "FXComp.kParamThreshUD1": [
+   65.12429118156433,
+   173.30610752105713
+  ],
+  "FXComp.kParamThreshUD2": [
+   46.031761169433594,
+   100.00004768371582
+  ],
+  "FXComp.kParamWet": [
+   0.0,
+   49.707600474357605
+  ],
+  "FXComp.kParamXoverHi": [
+   2500.0001050650008,
+   5386.955479960296
+  ],
+  "FXComp.kParamXoverLow": [
+   69.13462648419637,
+   200.35426677649235
+  ],
+  "FXConv.kParamAttack": [
+   0.003269708326742381,
+   1.2485336540911185
+  ],
+  "FXConv.kParamDamping": [
+   69.88304257392883,
+   100.0
+  ],
+  "FXConv.kParamDecay": [
+   0.006499935349462426,
+   20.430801747617377
+  ],
+  "FXConv.kParamEnable": [
+   0.0,
+   0.0
+  ],
+  "FXConv.kParamIpTrim": [
+   -17.99999976158142,
+   1.0643277168273926
+  ],
+  "FXConv.kParamLevelOut": [
+   0.1666666567325592,
+   0.6328809857368469
+  ],
+  "FXConv.kParamPredelay": [
+   0.0023708497149738566,
+   0.16675344201673045
+  ],
+  "FXConv.kParamSize": [
+   10.659944094289708,
+   795.3985902823764
+  ],
+  "FXConv.kParamTone": [
+   -80.11695444583893,
+   100.0
+  ],
+  "FXConv.kParamWet": [
+   0.0,
+   100.0
+  ],
+  "FXDelay.kParamBW": [
+   0.75,
+   8.25
+  ],
+  "FXDelay.kParamBeatSync": [
+   0.0,
+   0.0
+  ],
+  "FXDelay.kParamEnable": [
+   0.0,
+   0.0
+  ],
+  "FXDelay.kParamFeedback": [
+   2.5730982422828674,
+   96.80989384651184
+  ],
+  "FXDelay.kParamFreq": [
+   292.3456528251877,
+   6658.158677947902
+  ],
+  "FXDelay.kParamLevelOut": [
+   0.2982456088066101,
+   1.0
+  ],
+  "FXDelay.kParamLink": [
+   1.0,
+   1.0
+  ],
+  "FXDelay.kParamMode": [
+   1.0,
+   2.0
+  ],
+  "FXDelay.kParamOffsetL": [
+   0.5,
+   1.5
+  ],
+  "FXDelay.kParamOffsetR": [
+   0.5,
+   1.5
+  ],
+  "FXDelay.kParamTimeL": [
+   0.004128528594970703,
+   0.22506255809688058
+  ],
+  "FXDelay.kParamTimeR": [
+   0.0012786460742430631,
+   0.18430216137294897
+  ],
+  "FXDelay.kParamWet": [
+   0.0,
+   100.0
+  ],
+  "FXDistortion.kParamBW": [
+   0.075,
+   5.175320912797081
+  ],
+  "FXDistortion.kParamDrive": [
+   0.0,
+   100.0
+  ],
+  "FXDistortion.kParamEnable": [
+   0.0,
+   0.0
+  ],
+  "FXDistortion.kParamFreq": [
+   0.26231837272644043,
+   0.9238163828849792
+  ],
+  "FXDistortion.kParamLPHP": [
+   3.3538818359375,
+   100.0
+  ],
+  "FXDistortion.kParamLevelOut": [
+   0.3790261745452881,
+   0.8421052694320679
+  ],
+  "FXDistortion.kParamNumStages": [
+   2.0,
+   8.0
+  ],
+  "FXDistortion.kParamPrePost": [
+   1.0,
+   2.0
+  ],
+  "FXDistortion.kParamWet": [
+   0.0,
+   93.97733807563782
+  ],
+  "FXEQ.kParamEnable": [
+   0.0,
+   0.0
+  ],
+  "FXEQ.kParamFreq1": [
+   21.53320125,
+   17349.776552895557
+  ],
+  "FXEQ.kParamFreq2": [
+   25.150985915193697,
+   20000.0
+  ],
+  "FXEQ.kParamGain1": [
+   -24.0,
+   17.122807502746582
+  ],
+  "FXEQ.kParamGain2": [
+   -24.0,
+   24.0
+  ],
+  "FXEQ.kParamLevelOut": [
+   0.3333333134651184,
+   0.707602322101593
+  ],
+  "FXEQ.kParamReso1": [
+   0.0,
+   86.3157868385315
+  ],
+  "FXEQ.kParamReso2": [
+   0.0,
+   100.0
+  ],
+  "FXEQ.kParamType1": [
+   1.0,
+   2.0
+  ],
+  "FXEQ.kParamType2": [
+   1.0,
+   2.0
+  ],
+  "FXFilter.kParamDrive": [
+   20.107875764369965,
+   52.32490301132202
+  ],
+  "FXFilter.kParamEnable": [
+   0.0,
+   0.0
+  ],
+  "FXFilter.kParamFreq": [
+   0.0,
+   1.0
+  ],
+  "FXFilter.kParamLevelOut": [
+   0.4502924084663391,
+   0.7280701994895935
+  ],
+  "FXFilter.kParamReso": [
+   1.4619886875152588,
+   83.91813039779663
+  ],
+  "FXFilter.kParamStereo": [
+   26.608186960220337,
+   59.94151830673218
+  ],
+  "FXFilter.kParamVar": [
+   23.391816020011902,
+   100.0
+  ],
+  "FXFilter.kParamWet": [
+   0.0,
+   69.88304257392883
+  ],
+  "FXFilter.kParamX": [
+   1.0,
+   1.0
+  ],
+  "FXFlanger.kParamDepth": [
+   37.19298541545868,
+   77.48538255691528
+  ],
+  "FXFlanger.kParamFeedback": [
+   27.7777761220932,
+   96.49122953414917
+  ],
+  "FXFlanger.kParamLevelOut": [
+   0.3742690086364746,
+   0.3742690086364746
+  ],
+  "FXFlanger.kParamRate": [
+   0.0,
+   1.150760244124225
+  ],
+  "FXFlanger.kParamWet": [
+   0.0,
+   90.35087823867798
+  ],
+  "FXFlanger.kParamWidth": [
+   0.0,
+   360.0
+  ],
+  "FXHyperD.kParamDetune": [
+   10.964913666248322,
+   100.0
+  ],
+  "FXHyperD.kParamDimESize": [
+   3.5087719559669495,
+   26.31579041481018
+  ],
+  "FXHyperD.kParamDimEWet": [
+   1.461988314986229,
+   84.63712930679321
+  ],
+  "FXHyperD.kParamEnable": [
+   0.0,
+   0.0
+  ],
+  "FXHyperD.kParamLevelOut": [
+   0.33508771657943726,
+   0.8830409049987793
+  ],
+  "FXHyperD.kParamRate": [
+   14.561399817466736,
+   100.0
+  ],
+  "FXHyperD.kParamRetrig": [
+   1.0,
+   1.0
+  ],
+  "FXHyperD.kParamUnison": [
+   2.000000089406967,
+   7.0
+  ],
+  "FXHyperD.kParamWet": [
+   0.0,
+   74.56140518188477
+  ],
+  "FXPhaser.kParamDepth": [
+   24.561403691768646,
+   100.0
+  ],
+  "FXPhaser.kParamDepth2": [
+   0.0,
+   0.7543859481811523
+  ],
+  "FXPhaser.kParamFeedback": [
+   25.175443291664124,
+   91.84210896492004
+  ],
+  "FXPhaser.kParamFreq": [
+   68.30223695833139,
+   2588.5364755331016
+  ],
+  "FXPhaser.kParamLevelOut": [
+   0.43567249178886414,
+   0.6271929740905762
+  ],
+  "FXPhaser.kParamNumPoles": [
+   1.0,
+   18.0
+  ],
+  "FXPhaser.kParamRate": [
+   0.0,
+   1.1034171150592111
+  ],
+  "FXPhaser.kParamWet": [
+   0.0,
+   90.35087823867798
+  ],
+  "FXPhaser.kParamWidth": [
+   0.0,
+   360.0
+  ],
+  "FXReverb.kParamDelay": [
+   0.0,
+   250.0
+  ],
+  "FXReverb.kParamEnable": [
+   0.0,
+   0.0
+  ],
+  "FXReverb.kParamFeedback": [
+   0.0,
+   74.14336800575256
+  ],
+  "FXReverb.kParamFreq": [
+   9.64912325143814,
+   100.0
+  ],
+  "FXReverb.kParamFreqB": [
+   0.0,
+   100.0
+  ],
+  "FXReverb.kParamFreqC": [
+   0.0,
+   100.0
+  ],
+  "FXReverb.kParamLevelOut": [
+   0.42105263471603394,
+   1.0
+  ],
+  "FXReverb.kParamMode": [
+   0.0,
+   100.0
+  ],
+  "FXReverb.kParamPreDelay": [
+   0.0035216688102150287,
+   0.28812055468580466
+  ],
+  "FXReverb.kParamSize": [
+   0.0,
+   100.0
+  ],
+  "FXReverb.kParamVintageScale": [
+   0.0,
+   100.0
+  ],
+  "FXReverb.kParamVintageScaleB": [
+   13.807222247123718,
+   100.0
+  ],
+  "FXReverb.kParamWet": [
+   0.0,
+   100.0
+  ],
+  "FXReverb.kParamWidth": [
+   0.0,
+   100.0
+  ],
+  "FXSplit.kParamFreq": [
+   629.1059234287375,
+   5780.913354731543
+  ],
+  "FXSplit.kParamModuleCount1": [
+   1.0,
+   1.0
+  ],
+  "FXSplit.kParamModuleCount2": [
+   1.0,
+   2.0
+  ],
+  "FXSplitMS.kParamModuleCount2": [
+   2.0,
+   2.0
+  ],
+  "FXUtils.kParamBalance": [
+   -1.403510570526123,
+   23.976612091064453
+  ],
+  "FXUtils.kParamHPF": [
+   24.67915627969786,
+   99.87980385587123
+  ],
+  "FXUtils.kParamLFMono": [
+   1.0,
+   1.0
+  ],
+  "FXUtils.kParamLFXover": [
+   20.25,
+   400.0
+  ],
+  "FXUtils.kParamLPF": [
+   102.54462017807775,
+   1035.658722064619
+  ],
+  "FXUtils.kParamLevelOut": [
+   0.0,
+   1.0
+  ],
+  "FXUtils.kParamWet": [
+   0.0,
+   0.0
+  ],
+  "FXUtils.kParamWidth": [
+   0.0,
+   99.99998211860763
+  ],
+  "Global.kParamBendRangeDn": [
+   -12.0,
+   -12.0
+  ],
+  "Global.kParamBendRangeUp": [
+   12.0,
+   24.0
+  ],
+  "Global.kParamFXBus1Dest": [
+   1.0,
+   1.0
+  ],
+  "Global.kParamFXBus1Vol": [
+   0.3694983062725061,
+   1.2650730327698696
+  ],
+  "Global.kParamGlobalTuning": [
+   447.99999952316284,
+   447.99999952316284
+  ],
+  "Global.kParamLegato": [
+   1.0,
+   1.0
+  ],
+  "Global.kParamLimitSameNotePolyphony": [
+   1.0,
+   1.0
+  ],
+  "Global.kParamMasterVolume": [
+   0.10028158800777476,
+   1.0
+  ],
+  "Global.kParamModWheel": [
+   11.023622047244094,
+   11.023622047244094
+  ],
+  "Global.kParamMonoToggle": [
+   1.0,
+   1.0
+  ],
+  "Global.kParamPolyCount": [
+   2.0,
+   16.0
+  ],
+  "Global.kParamPortaAlways": [
+   1.0,
+   1.0
+  ],
+  "Global.kParamPortaScaled": [
+   1.0,
+   1.0
+  ],
+  "Global.kParamPortamentoCurve": [
+   -23.19999933242798,
+   44.0000057220459
+  ],
+  "Global.kParamPortamentoTime": [
+   1.750892286804246e-09,
+   0.2727129804162216
+  ],
+  "Global.kParamS1Compatibility": [
+   1.0,
+   1.0
+  ],
+  "Global.kParamSwing": [
+   51.02796107530594,
+   53.49506586790085
+  ],
+  "Global.kParamSwingDiv": [
+   2.0,
+   2.0
+  ],
+  "Global.kParamTranspose": [
+   -24.0,
+   -12.0
+  ],
+  "GranularOsc.kParamDensity": [
+   0.026336615985919208,
+   169.68117457912655
+  ],
+  "GranularOsc.kParamDensityDotted": [
+   1.0,
+   1.0
+  ],
+  "GranularOsc.kParamDensityTriplet": [
+   1.0,
+   1.0
+  ],
+  "GranularOsc.kParamGrainLength": [
+   0.07912181340570898,
+   1.373467695250696
+  ],
+  "GranularOsc.kParamRandomDir": [
+   1.0000000707805157,
+   85.38011908531189
+  ],
+  "GranularOsc.kParamRandomGain": [
+   9.122806787490845,
+   53.684210777282715
+  ],
+  "GranularOsc.kParamRandomGrainLength": [
+   5.263157933950424,
+   54.03508543968201
+  ],
+  "GranularOsc.kParamRandomOffset": [
+   0.20000000949949026,
+   76.9005835056305
+  ],
+  "GranularOsc.kParamRandomPan": [
+   30.877193808555603,
+   89.76607918739319
+  ],
+  "GranularOsc.kParamRandomPitch": [
+   0.0010402378725628755,
+   3.058453255018759
+  ],
+  "GranularOsc.kParamWarp": [
+   0.48245614767074585,
+   0.5789473652839661
+  ],
+  "GranularOsc.kParamWarp2": [
+   0.48830410838127136,
+   1.0
+  ],
+  "GranularOsc.kParamWindowSkew": [
+   41.447389125823975,
+   41.447389125823975
+  ],
+  "LFO.kParamBeatSync": [
+   0.0,
+   0.0
+  ],
+  "LFO.kParamDefaultMode": [
+   0.0,
+   0.0
+  ],
+  "LFO.kParamDotted": [
+   1.0,
+   1.0
+  ],
+  "LFO.kParamGridX": [
+   16.0,
+   32.0
+  ],
+  "LFO.kParamGridY": [
+   16.0,
+   16.0
+  ],
+  "LFO.kParamMono": [
+   1.0,
+   1.0
+  ],
+  "LFO.kParamRate": [
+   0.0010417384747977176,
+   52.41643455041246
+  ],
+  "LFO.kParamRate10x": [
+   1.0,
+   1.0
+  ],
+  "LFO.kParamRise": [
+   2.428070306777954,
+   4.0
+  ],
+  "LFO.kParamSmooth": [
+   8.771929144859314,
+   100.0
+  ],
+  "LFO.kParamTriplets": [
+   1.0,
+   1.0
+  ],
+  "Macro.kParamValue": [
+   0.04797149158548564,
+   100.0
+  ],
+  "MidiClip.kParamLaunchQuantize": [
+   0.0,
+   0.0
+  ],
+  "MidiClip.kParamLaunchRetrig": [
+   1.0,
+   1.0
+  ],
+  "MidiClip.kParamNoteGate": [
+   1.0,
+   1.0
+  ],
+  "MidiClip.kParamPlaybackModeTime": [
+   6.0,
+   6.0
+  ],
+  "MidiClip.kParamRate": [
+   0.2857142984867096,
+   0.4285714328289032
+  ],
+  "ModSlot.kParamAmount": [
+   -100.0,
+   100.0
+  ],
+  "ModSlot.kParamAuxCurve": [
+   -89.99999091029167,
+   45.31738758087158
+  ],
+  "ModSlot.kParamAuxInverted": [
+   1.0,
+   1.0
+  ],
+  "ModSlot.kParamBipolar": [
+   1.0,
+   1.0
+  ],
+  "ModSlot.kParamBypass": [
+   1.0,
+   1.0
+  ],
+  "ModSlot.kParamCurveIn": [
+   -12.5,
+   -4.6875
+  ],
+  "ModSlot.kParamMainCurveData": [
+   1.0,
+   1.0
+  ],
+  "ModSlot.kParamOut": [
+   3.6666642874479294,
+   96.0
+  ],
+  "MultiSampleOsc.kParamEnvAttack": [
+   0.0,
+   0.1000000014901161
+  ],
+  "MultiSampleOsc.kParamEnvDecay": [
+   0.0,
+   1.4999999999999996
+  ],
+  "MultiSampleOsc.kParamEnvOverride": [
+   1.0,
+   1.0
+  ],
+  "MultiSampleOsc.kParamEnvRelease": [
+   0.029999999329447715,
+   12.911295214186758
+  ],
+  "MultiSampleOsc.kParamEnvSustain": [
+   0.0,
+   0.5
+  ],
+  "MultiSampleOsc.kParamTimbreShift": [
+   -15.71929931640625,
+   22.00701141357422
+  ],
+  "MultiSampleOsc.kParamVelTrackOverride": [
+   1.0,
+   1.0
+  ],
+  "MultiSampleOsc.kParamWarp": [
+   0.24912281334400177,
+   1.0
+  ],
+  "NoiseOsc.kParamColor": [
+   0.0,
+   0.8976608514785767
+  ],
+  "NoiseOsc.kParamInitialPhase": [
+   7.55208283662796,
+   100.0
+  ],
+  "NoiseOsc.kParamOneShot": [
+   1.0,
+   1.0
+  ],
+  "NoiseOsc.kParamRandomPhase": [
+   10.087719559669495,
+   57.81250596046448
+  ],
+  "Oscillator.kParamBaseTempo": [
+   104.99999999999999,
+   104.99999999999999
+  ],
+  "Oscillator.kParamCoarsePit": [
+   -24.0,
+   -0.10526275634765625
+  ],
+  "Oscillator.kParamDetune": [
+   0.0,
+   1.0
+  ],
+  "Oscillator.kParamDetuneWid": [
+   31.41961395740509,
+   100.0
+  ],
+  "Oscillator.kParamEnable": [
+   0.0,
+   1.0
+  ],
+  "Oscillator.kParamEnd": [
+   18.567831814289093,
+   97.04183340072632
+  ],
+  "Oscillator.kParamFine": [
+   -79.99999970197678,
+   50.0
+  ],
+  "Oscillator.kParamLoopCrossfade": [
+   4.666666686534882,
+   44.999998807907104
+  ],
+  "Oscillator.kParamLoopEnd": [
+   2.9730675742030144,
+   99.99663141583697
+  ],
+  "Oscillator.kParamLoopStart": [
+   0.463015865534544,
+   95.36373961384422
+  ],
+  "Oscillator.kParamOctave": [
+   -4.0,
+   4.0
+  ],
+  "Oscillator.kParamPan": [
+   -50.0,
+   50.0
+  ],
+  "Oscillator.kParamPitch": [
+   -10.0,
+   9.0
+  ],
+  "Oscillator.kParamPitchTrack": [
+   0.0,
+   1.0
+  ],
+  "Oscillator.kParamScanRate": [
+   -57.91621208190918,
+   200.0
+  ],
+  "Oscillator.kParamStart": [
+   0.2193278633058071,
+   52.70942449569702
+  ],
+  "Oscillator.kParamUnison": [
+   2.0,
+   16.0
+  ],
+  "Oscillator.kParamUnisonRange": [
+   0.0,
+   11.0
+  ],
+  "Oscillator.kParamUnisonStereo": [
+   0.0,
+   70.3125
+  ],
+  "Oscillator.kParamVolume": [
+   0.0,
+   1.0
+  ],
+  "RoutingSlot.kParamFXBus1Level": [
+   100.0,
+   100.0
+  ],
+  "RoutingSlot.kParamFilterBalance": [
+   0.0,
+   100.0
+  ],
+  "SampleOsc.kParamWarp": [
+   0.14912280440330505,
+   1.0
+  ],
+  "SampleOsc.kParamWarp2": [
+   0.27192986011505127,
+   1.0
+  ],
+  "SpectralOsc.kParamFreqLo": [
+   133.57554152573027,
+   1062.451943938213
+  ],
+  "SpectralOsc.kParamPhaseLock": [
+   1.0,
+   1.0
+  ],
+  "SpectralOsc.kParamSpecFltShift": [
+   -100.0,
+   100.0
+  ],
+  "SpectralOsc.kParamSpecFltWetDry": [
+   0.0,
+   76.60819292068481
+  ],
+  "SpectralOsc.kParamTransients": [
+   1.0,
+   1.0
+  ],
+  "SpectralOsc.kParamWarp": [
+   0.24912281334400177,
+   0.8561403155326843
+  ],
+  "SpectralOsc.kParamWarp2": [
+   0.16491228342056274,
+   0.8666666746139526
+  ],
+  "VoiceFilter.kParamDrive": [
+   1.8109237775206566,
+   100.0
+  ],
+  "VoiceFilter.kParamEnable": [
+   1.0,
+   1.0
+  ],
+  "VoiceFilter.kParamFreq": [
+   0.0,
+   1.0
+  ],
+  "VoiceFilter.kParamKeyTrack": [
+   1.0,
+   1.0
+  ],
+  "VoiceFilter.kParamLevelOut": [
+   0.5628769397735596,
+   1.0
+  ],
+  "VoiceFilter.kParamPad": [
+   1.0,
+   1.0
+  ],
+  "VoiceFilter.kParamReso": [
+   0.0,
+   100.0
+  ],
+  "VoiceFilter.kParamStereo": [
+   34.7953200340271,
+   34.7953200340271
+  ],
+  "VoiceFilter.kParamVar": [
+   2.807017043232918,
+   100.0
+  ],
+  "VoiceFilter.kParamWet": [
+   0.0,
+   97.80701994895935
+  ],
+  "WTOsc.kParamInitialPhase": [
+   0.0,
+   282.631573677063
+  ],
+  "WTOsc.kParamRandomPhase": [
+   0.0,
+   75.26041865348816
+  ],
+  "WTOsc.kParamTablePos": [
+   1.2087693475186825,
+   256.0
+  ],
+  "WTOsc.kParamWarp": [
+   0.005847945809364319,
+   1.0
+  ],
+  "WTOsc.kParamWarp2": [
+   0.11228068917989731,
+   1.0
+  ],
+  "WTOsc.kParamWarpVar": [
+   0.1067708358168602,
+   1.0
+  ],
+  "WTOsc.kParamXfadeMode": [
+   1.0,
+   1.0
+  ]
+ },
+ "enums": {
+  "ArpClip.kParamShape": [
+   "ConvAndDiv",
+   "Converge",
+   "Down",
+   "Pattern",
+   "ThumbUp"
+  ],
+  "FXDistortion.kParamMode": [
+   "kAsym",
+   "kDiode1",
+   "kDiode2",
+   "kDownsample",
+   "kHardClip",
+   "kLinFold",
+   "kOverdrive",
+   "kRectify",
+   "kSinFold",
+   "kSineShaper",
+   "kSoftClip",
+   "kSoftSat",
+   "kTapeSat",
+   "kXShaperAsym",
+   "kZeroSquare"
+  ],
+  "FXFilter.kParamType": [
+   "BandReject",
+   "CombH6P",
+   "CombHL6P",
+   "Combs",
+   "Diffuser",
+   "ExpBPF",
+   "FlangeHL6N",
+   "FlangeL6P",
+   "H12",
+   "H18",
+   "H6",
+   "LN12",
+   "LadderMg",
+   "MgL12",
+   "MgL18",
+   "MgL24",
+   "N24",
+   "Reverb1",
+   "ZDF_A"
+  ],
+  "FXReverb.kParamType": [
+   "kAbyss",
+   "kHall",
+   "kSpace",
+   "kVintage"
+  ],
+  "GranularOsc.kParamDensityMode": [
+   "kDensityBPM"
+  ],
+  "GranularOsc.kParamWarpMenu": [
+   "kFilterHPF",
+   "kFilterLPF",
+   "kPD_SUB"
+  ],
+  "GranularOsc.kParamWarpMenu2": [
+   "kFilterHPF",
+   "kFilterLPF"
+  ],
+  "LFO.kParamMode": [
+   "Envelope",
+   "Free"
+  ],
+  "LFO.kParamType": [
+   "Lorenz",
+   "RandomSH",
+   "Rossler"
+  ],
+  "MidiClip.kParamPlaybackMode": [
+   "OneShot",
+   "Pendulum"
+  ],
+  "MidiClip.kParamSpanKeyboardMode": [
+   "Mono",
+   "Poly"
+  ],
+  "MultiSampleOsc.kParamWarpMenu": [
+   "kFM_OSC",
+   "kFilterHPF",
+   "kFilterLPF",
+   "kRM_FILT2"
+  ],
+  "NoiseOsc.kParamNoiseType": [
+   "Geiger",
+   "Pink",
+   "White"
+  ],
+  "Oscillator.kParamDetuneMode": [
+   "kDetuneRandom",
+   "kDetuneSuper"
+  ],
+  "Oscillator.kParamLoopMode": [
+   "kForward",
+   "kPingPong",
+   "kReverse"
+  ],
+  "Oscillator.kParamType": [
+   "kOsc_Granular",
+   "kOsc_MultiSample",
+   "kOsc_Sample",
+   "kOsc_Spectral"
+  ],
+  "RoutingSlot.kParamRoutingDest": [
+   "kRoutingDestDirect",
+   "kRoutingDestFilter",
+   "kRoutingDestMaster",
+   "kRoutingDestNone"
+  ],
+  "SampleOsc.kParamWarpMenu": [
+   "kDistSinFold",
+   "kDistSoftClip",
+   "kDistTube",
+   "kFilterHPF",
+   "kFilterLPF",
+   "kPD_OSC",
+   "kSelfPD"
+  ],
+  "SampleOsc.kParamWarpMenu2": [
+   "kDistTube",
+   "kFilterLPF",
+   "kPD_OSC",
+   "kSelfPD"
+  ],
+  "SpectralOsc.kParamWarpMenu": [
+   "kAddsubharmonics",
+   "kDetune",
+   "kGate",
+   "kPeakFollow",
+   "kPeakHarmUp",
+   "kSpectralPitchShift",
+   "kSpectralShift",
+   "kSpread"
+  ],
+  "SpectralOsc.kParamWarpMenu2": [
+   "kDetune",
+   "kFilterHPF",
+   "kGate",
+   "kSpectralComb",
+   "kSpectralShift",
+   "kSpread"
+  ],
+  "SubOsc.kParamShape": [
+   "kPulse",
+   "kRoundRect",
+   "kSaw",
+   "kSquare",
+   "kTriangle"
+  ],
+  "VoiceFilter.kParamType": [
+   "B12",
+   "B24",
+   "BandReject",
+   "Comb2",
+   "CombHL6N",
+   "CombHL6P",
+   "CombP",
+   "Combs",
+   "ExpBPF",
+   "FormantONE",
+   "FormantTWB",
+   "H18",
+   "H6",
+   "L12",
+   "LNH12",
+   "MgL18",
+   "MgL24",
+   "MgL6",
+   "N24",
+   "Reverb1",
+   "SNH1",
+   "SNH2",
+   "ZDF_A"
+  ],
+  "WTOsc.kParamWarpMenu": [
+   "kAM_OSC",
+   "kASYMNeg",
+   "kBendNeg",
+   "kBendPos",
+   "kDLM",
+   "kDistSineShaper",
+   "kEvenOdd",
+   "kFM_OSC",
+   "kFM_OSC2",
+   "kFilterHPF",
+   "kFilterLPF",
+   "kPD_OSC",
+   "kPD_OSC2",
+   "kPWM",
+   "kRM_FILT2",
+   "kSelfPD",
+   "kSync"
+  ],
+  "WTOsc.kParamWarpMenu2": [
+   "kASYMPos",
+   "kASYMPosNeg",
+   "kBendPos",
+   "kDLM",
+   "kDistSineShaper",
+   "kDistSoftClip",
+   "kEvenOdd",
+   "kFilterHPF",
+   "kFilterLPF",
+   "kPD_OSC",
+   "kRM_OSC",
+   "kSelfPD",
+   "kSync"
+  ]
+ }
+}

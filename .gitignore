@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+out/
+Shaman_Architect_Presets/
+shaman_taste.json
